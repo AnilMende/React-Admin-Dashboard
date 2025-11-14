@@ -29,12 +29,19 @@ const Navbar = () => {
                     </div>
                     <div className="item">
                         <NotificationsNoneOutlinedIcon className="icon"/>
+                        <div className="counter">1</div>
                     </div>
                     <div className="item">
                         <ChatBubbleOutlineOutlinedIcon className="icon"/>
+                        <div className="counter">2</div>
                     </div>
                     <div className="item">
                         <ListOutlinedIcon className="icon"/>
+                    </div>
+
+                    {/* profile */}
+                    <div className="item">
+                        <img src="profile-img.png" alt=""  className="avatar"/>
                     </div>
                 </div>
             </div>
